@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <li style="float:right"><a href="DangerOfAIGAME.html" id="nav-game">Bibliography</a></li>
         <!--<li style="float:right"><a href="#about" id="nav-about">About</a></li>-->
         <li class="dropdown">
-            <a href="index.html" id="nav-home" class="dropbtn">2010 Haiti Earthquake</a>
+            <a href="Index.html" id="nav-home" class="dropbtn">2010 Haiti Earthquake</a>
             <div class="dropdown-content">
                 <a href="#intro">Introduction</a>
                 <a href="#causes">Causes</a>

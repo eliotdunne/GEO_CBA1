@@ -19,10 +19,13 @@
 
 html {
   height: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
 }
 
 .parallax {
-
+  display: block;
+  width: 100%;
   /* Full height */
   height: 45vh; 
 
@@ -39,7 +42,7 @@ html {
 }
 
 .pimg2{
-  background-image: url('img_parallax2.jpg');
+  background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85");
 }
 
 .pstart {
