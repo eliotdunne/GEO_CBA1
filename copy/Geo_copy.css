@@ -3,6 +3,20 @@
   font-weight: 400;
 }
 
+:root {
+  --page-background: #efe9e7;
+  --text-color: #252525;
+  --navbar-background: #333333;
+  --navbar-text: #ffffff;
+  --navbar-active-background: #867070;
+  --section-background: #D5B4B4;
+  --section-alt-background: #c7a8a8;
+  --bibliography-background: #333333;
+  --bibliography-text: #ffffff;
+  --bibliography-link: #f2dada;
+  --image-shadow: 0 8px 24px rgba(51, 51, 51, 0.18);
+}
+
 html {
   height: 100%;
   scroll-behavior: smooth;
@@ -12,8 +26,8 @@ html {
 body {
   padding: 0;
   margin: 0;
-  background: #efe9e7;
-  color: #252525;
+  background: var(--page-background);
+  color: var(--text-color);
 }
 
 .parallax {
@@ -23,6 +37,7 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  transition: filter 0.25s ease;
 }
 
 .pimg1 {
@@ -48,7 +63,7 @@ body {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background-color: #333333;
+  background-color: var(--navbar-background);
 }
 
 .navbar li {
@@ -57,7 +72,7 @@ body {
 
 .navbar li a {
   display: block;
-  color: white;
+  color: var(--navbar-text);
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -65,7 +80,7 @@ body {
 
 .navbar li a:hover,
 .navbar li a.active {
-  background-color: #867070;
+  background-color: var(--navbar-active-background);
 }
 
 .navbar .nav-title {
@@ -88,7 +103,7 @@ body {
 }
 
 .wibb {
-  background-color: #D5B4B4;
+  background-color: var(--section-background);
   border: none;
   display: flex;
   flex-direction: column;
@@ -104,7 +119,7 @@ body {
 
 .content-section:nth-of-type(even),
 .topic-band {
-  background-color: #c7a8a8;
+  background-color: var(--section-alt-background);
 }
 
 .content-section h2,
@@ -129,7 +144,8 @@ body {
   margin-top: 24px;
   border-radius: 8px;
   object-fit: cover;
-  box-shadow: 0 8px 24px rgba(51, 51, 51, 0.18);
+  box-shadow: var(--image-shadow);
+  transition: filter 0.25s ease;
 }
 
 .image-grid {
@@ -145,13 +161,14 @@ body {
   height: 300px;
   border-radius: 8px;
   object-fit: cover;
+  transition: filter 0.25s ease;
 }
 
 .bibliography {
   min-height: 320px;
   padding: 55px 24px 70px;
-  background: #333333;
-  color: white;
+  background: var(--bibliography-background);
+  color: var(--bibliography-text);
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -175,7 +192,7 @@ body {
 }
 
 .bibliography a {
-  color: #f2dada;
+  color: var(--bibliography-link);
   overflow-wrap: anywhere;
 }
 

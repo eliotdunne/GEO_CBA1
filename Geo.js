@@ -2,20 +2,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const navbarHTML = `
     <ul class="merriweather1">
-    
-
         <li style="float:right"><a href="DangerOfAIGAME.html" id="nav-game">Bibliography</a></li>
         <!--<li style="float:right"><a href="#about" id="nav-about">About</a></li>-->
-          <li class="dropdown">
-    <a href="index.html" id"nav-home" class="dropbtn" >2010 Haiti Earthquake</a>
-    <div class="dropdown-content">
-     <a href="#intro">Introduction</a>
-<a href="#causes">Causes</a>
-<a href="#impacts">Impacts</a>
-<a href="#buildings">Buildings</a>
-<a href="#recovery">Recovery</a>
-<a href="#response">Response</a>
-<a href="#bibliography">Bibliography</a>
+        <li class="dropdown">
+            <a href="index.html" id="nav-home" class="dropbtn">2010 Haiti Earthquake</a>
+            <div class="dropdown-content">
+                <a href="#intro">Introduction</a>
+                <a href="#causes">Causes</a>
+                <a href="#impacts">Impacts</a>
+                <a href="#buildings">Buildings</a>
+                <a href="#recovery">Recovery</a>
+                <a href="#response">Response</a>
+                <a href="#bibliography">Bibliography</a>
+            </div>
+        </li>
     </ul>
     `;
 
