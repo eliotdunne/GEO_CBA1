@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <div class="dropdown-content">
                 <a href="#intro">Introduction</a>
                 <a href="#causes">Causes</a>
+                <a href="#WWW">Three W's</a> 
                 <a href="#impacts">Impacts</a>
                 <a href="#buildings">Buildings</a>
                 <a href="#recovery">Recovery</a>

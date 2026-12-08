@@ -42,7 +42,7 @@ html {
 }
 
 .pimg2{
-  background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("https://www.unicef.org/sites/default/files/styles/media_large_image/public/UNI87990.jpg.webp?itok=FEgFXdM-");
 }
 
 .pstart {
@@ -174,13 +174,18 @@ li.dropdown {
   border-radius: 20px;
   object-fit: cover;
   transition: filter 0.25s ease;
+    transition: transform .2s;
 }
 
-#causes + .toeimg {
+.toeimg {
   width: min(900px, calc(100% - 40px));
   max-height: none;
   border-radius: 6px;
   object-fit: contain;
+}
+
+.toeimg:hover {
+  transform: scale(1.1);
 }
 
 .bibliography {
