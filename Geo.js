@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 <a href="#causes">Causes</a>
                 <a href="#WWW">What?</a> 
                 <a href="#impacts">Impacts</a>
+                <a href="#daily-life">Daily Life</a>
                 <a href="#buildings">Buildings</a>
                 <a href="#recovery">Recovery</a>
                 <a href="#response">Response</a>
